@@ -40,7 +40,7 @@ This repository is configured with [GitHub Copilot](https://github.com/features/
 
 ### Usage
 
-- **Agents**: Invoke from the Copilot chat agent picker (e.g., `@debug`, `@plan`)
+- **Agents**: Invoke from the Copilot chat agent picker (e.g., `Debug Mode Instructions`, `Plan Mode - Strategic Planning & Architecture`)
 - **Instructions**: Applied automatically when editing matching files
 - **Prompts**: Use from the Copilot chat prompt picker
 
