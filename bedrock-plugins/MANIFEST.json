@@ -1,0 +1,998 @@
+[
+  {
+    "plugin": "gstack",
+    "upstream": "garrytan/gstack",
+    "commit": "2cfd21f287f4dd6ee1f33aaa3f01e8d81f3cf599",
+    "path": "./vendor/garrytan_gstack/plugins/gstack"
+  },
+  {
+    "plugin": "superpowers",
+    "upstream": "obra/superpowers",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "./vendor/obra_superpowers"
+  },
+  {
+    "plugin": "codex",
+    "upstream": "openai/codex-plugin-cc",
+    "commit": "db52e28f4d9ded852ab3942cea316258ae4ef346",
+    "path": "./vendor/openai_codex-plugin-cc/plugins/codex"
+  },
+  {
+    "plugin": "financial-analysis",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/vertical-plugins/financial-analysis"
+  },
+  {
+    "plugin": "investment-banking",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/vertical-plugins/investment-banking"
+  },
+  {
+    "plugin": "equity-research",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/vertical-plugins/equity-research"
+  },
+  {
+    "plugin": "private-equity",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/vertical-plugins/private-equity"
+  },
+  {
+    "plugin": "fund-admin",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/vertical-plugins/fund-admin"
+  },
+  {
+    "plugin": "operations",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/vertical-plugins/operations"
+  },
+  {
+    "plugin": "pitch-agent",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/pitch-agent"
+  },
+  {
+    "plugin": "market-researcher",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/market-researcher"
+  },
+  {
+    "plugin": "earnings-reviewer",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/earnings-reviewer"
+  },
+  {
+    "plugin": "meeting-prep-agent",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/meeting-prep-agent"
+  },
+  {
+    "plugin": "model-builder",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/model-builder"
+  },
+  {
+    "plugin": "gl-reconciler",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/gl-reconciler"
+  },
+  {
+    "plugin": "kyc-screener",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/kyc-screener"
+  },
+  {
+    "plugin": "valuation-reviewer",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/valuation-reviewer"
+  },
+  {
+    "plugin": "month-end-closer",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/month-end-closer"
+  },
+  {
+    "plugin": "statement-auditor",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/agent-plugins/statement-auditor"
+  },
+  {
+    "plugin": "lseg",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/partner-built/lseg"
+  },
+  {
+    "plugin": "sp-global",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/plugins/partner-built/spglobal"
+  },
+  {
+    "plugin": "msft-365-install",
+    "upstream": "anthropics/financial-services-plugins",
+    "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+    "path": "./vendor/anthropics_financial-services-plugins/claude-for-msft-365-install"
+  },
+  {
+    "plugin": "commercial-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/commercial-legal"
+  },
+  {
+    "plugin": "privacy-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/privacy-legal"
+  },
+  {
+    "plugin": "product-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/product-legal"
+  },
+  {
+    "plugin": "corporate-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/corporate-legal"
+  },
+  {
+    "plugin": "employment-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/employment-legal"
+  },
+  {
+    "plugin": "regulatory-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/regulatory-legal"
+  },
+  {
+    "plugin": "ai-governance-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/ai-governance-legal"
+  },
+  {
+    "plugin": "litigation-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/litigation-legal"
+  },
+  {
+    "plugin": "law-student",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/law-student"
+  },
+  {
+    "plugin": "legal-clinic",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/legal-clinic"
+  },
+  {
+    "plugin": "legal-builder-hub",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/legal-builder-hub"
+  },
+  {
+    "plugin": "ip-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/ip-legal"
+  },
+  {
+    "plugin": "cocounsel-legal",
+    "upstream": "anthropics/claude-for-legal",
+    "commit": "4a6c651889c97cc9140580363c73e0eb17379c2b",
+    "path": "./vendor/anthropics_claude-for-legal/external_plugins/cocounsel-legal"
+  },
+  {
+    "plugin": "marketing-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/marketing-skill"
+  },
+  {
+    "plugin": "c-level-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-advisor"
+  },
+  {
+    "plugin": "c-level-agents",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-agents"
+  },
+  {
+    "plugin": "general-counsel-advisor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-advisor/general-counsel-advisor"
+  },
+  {
+    "plugin": "arquiteto-de-empresa",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-advisor/arquiteto-de-empresa"
+  },
+  {
+    "plugin": "chief-data-officer-advisor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-advisor/chief-data-officer-advisor"
+  },
+  {
+    "plugin": "vpe-advisor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-advisor/vpe-advisor"
+  },
+  {
+    "plugin": "chief-customer-officer-advisor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-advisor/chief-customer-officer-advisor"
+  },
+  {
+    "plugin": "chief-ai-officer-advisor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-advisor/chief-ai-officer-advisor"
+  },
+  {
+    "plugin": "engineering-advanced-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering"
+  },
+  {
+    "plugin": "engineering-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering-team"
+  },
+  {
+    "plugin": "ra-qm-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team"
+  },
+  {
+    "plugin": "product-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/product-team"
+  },
+  {
+    "plugin": "pm-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/project-management"
+  },
+  {
+    "plugin": "business-growth-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/business-growth"
+  },
+  {
+    "plugin": "finance-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/finance"
+  },
+  {
+    "plugin": "pw",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering-team/playwright-pro"
+  },
+  {
+    "plugin": "self-improving-agent",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering-team/self-improving-agent"
+  },
+  {
+    "plugin": "autoresearch-agent",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/autoresearch-agent"
+  },
+  {
+    "plugin": "google-workspace-cli",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering-team/google-workspace-cli"
+  },
+  {
+    "plugin": "code-to-prd",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/product-team/code-to-prd"
+  },
+  {
+    "plugin": "agenthub",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/agenthub"
+  },
+  {
+    "plugin": "a11y-audit",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering-team/a11y-audit"
+  },
+  {
+    "plugin": "executive-mentor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/c-level-advisor/executive-mentor"
+  },
+  {
+    "plugin": "docker-development",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/docker-development"
+  },
+  {
+    "plugin": "helm-chart-builder",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/helm-chart-builder"
+  },
+  {
+    "plugin": "terraform-patterns",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/terraform-patterns"
+  },
+  {
+    "plugin": "research-summarizer",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/product-team/research-summarizer"
+  },
+  {
+    "plugin": "code-tour",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/code-tour"
+  },
+  {
+    "plugin": "demo-video",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/demo-video"
+  },
+  {
+    "plugin": "video-studio",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/video"
+  },
+  {
+    "plugin": "data-quality-auditor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/data-quality-auditor"
+  },
+  {
+    "plugin": "statistical-analyst",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/statistical-analyst"
+  },
+  {
+    "plugin": "apple-hig-expert",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/product-team/apple-hig-expert"
+  },
+  {
+    "plugin": "design-qa",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/product-team/design-qa"
+  },
+  {
+    "plugin": "llm-wiki",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/llm-wiki"
+  },
+  {
+    "plugin": "karpathy-coder",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/karpathy-coder"
+  },
+  {
+    "plugin": "feature-flags-architect",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/feature-flags-architect"
+  },
+  {
+    "plugin": "kubernetes-operator",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/kubernetes-operator"
+  },
+  {
+    "plugin": "chaos-engineering",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/chaos-engineering"
+  },
+  {
+    "plugin": "slo-architect",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/slo-architect"
+  },
+  {
+    "plugin": "write-a-skill",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/write-a-skill"
+  },
+  {
+    "plugin": "book-to-skill",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/book-to-skill"
+  },
+  {
+    "plugin": "workflow-builder",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/workflow-builder"
+  },
+  {
+    "plugin": "caveman",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/caveman"
+  },
+  {
+    "plugin": "hivemind",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/hivemind"
+  },
+  {
+    "plugin": "zero-hallucination-coder",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/zero-hallucination-coder"
+  },
+  {
+    "plugin": "agent-harness",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/agent-harness"
+  },
+  {
+    "plugin": "memory-engineering",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/memory-engineering"
+  },
+  {
+    "plugin": "skill-retro",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/skill-retro"
+  },
+  {
+    "plugin": "grill-me",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/grill-me"
+  },
+  {
+    "plugin": "handoff-engineering",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/handoff"
+  },
+  {
+    "plugin": "agile-product-owner",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/product-team/agile-product-owner"
+  },
+  {
+    "plugin": "capture-skill",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/capture"
+  },
+  {
+    "plugin": "email-pair",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/email"
+  },
+  {
+    "plugin": "reflect-skill",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/reflect"
+  },
+  {
+    "plugin": "handoff-productivity",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/handoff"
+  },
+  {
+    "plugin": "andreessen",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/andreessen"
+  },
+  {
+    "plugin": "roast",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/roast"
+  },
+  {
+    "plugin": "fable-goal",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/fable-goal"
+  },
+  {
+    "plugin": "weekly-review",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/weekly-review"
+  },
+  {
+    "plugin": "deep-work",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/deep-work"
+  },
+  {
+    "plugin": "meetings",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/meetings"
+  },
+  {
+    "plugin": "swedish-mentor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/swedish-mentor"
+  },
+  {
+    "plugin": "monetize",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/productivity/monetize"
+  },
+  {
+    "plugin": "landing",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/marketing/landing"
+  },
+  {
+    "plugin": "linkedin",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/marketing/linkedin"
+  },
+  {
+    "plugin": "pulse",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/pulse"
+  },
+  {
+    "plugin": "meta-research",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/meta-research"
+  },
+  {
+    "plugin": "litreview",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/litreview"
+  },
+  {
+    "plugin": "grants",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/grants"
+  },
+  {
+    "plugin": "dossier",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/dossier"
+  },
+  {
+    "plugin": "patent",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/patent"
+  },
+  {
+    "plugin": "syllabus",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/syllabus"
+  },
+  {
+    "plugin": "notebooklm",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/notebooklm"
+  },
+  {
+    "plugin": "research-orchestrator",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/research"
+  },
+  {
+    "plugin": "deepread",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research/deepread"
+  },
+  {
+    "plugin": "aeo",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/marketing-skill/skills/aeo"
+  },
+  {
+    "plugin": "cinematic-shot-prompting",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/marketing-skill/skills/cinematic-shot-prompting"
+  },
+  {
+    "plugin": "security-guidance",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/security-guidance"
+  },
+  {
+    "plugin": "skillopt-sleep",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/skillopt-sleep"
+  },
+  {
+    "plugin": "business-operations-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/business-operations"
+  },
+  {
+    "plugin": "commercial-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/commercial"
+  },
+  {
+    "plugin": "universal-scraping-architect",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/universal-scraping-architect"
+  },
+  {
+    "plugin": "research-ops-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/research-ops"
+  },
+  {
+    "plugin": "markdown-html-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/markdown-html"
+  },
+  {
+    "plugin": "youtube-full",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/marketing-skill/skills/youtube-full"
+  },
+  {
+    "plugin": "compliance-os",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/compliance-os"
+  },
+  {
+    "plugin": "snowflake-development",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering-team/snowflake-development"
+  },
+  {
+    "plugin": "behuman",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/behuman"
+  },
+  {
+    "plugin": "power-user-coach",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/claude-coach"
+  },
+  {
+    "plugin": "grill-with-docs",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/grill-with-docs"
+  },
+  {
+    "plugin": "llm-cost-optimizer",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/llm-cost-optimizer"
+  },
+  {
+    "plugin": "prompt-governance",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/prompt-governance"
+  },
+  {
+    "plugin": "business-investment-advisor",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/finance/business-investment-advisor"
+  },
+  {
+    "plugin": "video-content-strategist",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/marketing-skill/video-content-strategist"
+  },
+  {
+    "plugin": "compliance-team-eu-ai-act",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team/compliance-team-eu-ai-act"
+  },
+  {
+    "plugin": "compliance-team-iso42001",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team/compliance-team-iso42001"
+  },
+  {
+    "plugin": "access-lifecycle",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team/access-lifecycle"
+  },
+  {
+    "plugin": "cmmc-readiness",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team/cmmc-readiness"
+  },
+  {
+    "plugin": "cra-readiness",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team/cra-readiness"
+  },
+  {
+    "plugin": "nis2-readiness",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team/nis2-readiness"
+  },
+  {
+    "plugin": "dora-readiness",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team/dora-readiness"
+  },
+  {
+    "plugin": "medical-device-software",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/ra-qm-team/medical-device-software"
+  },
+  {
+    "plugin": "collab-proof",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/collab-proof"
+  },
+  {
+    "plugin": "human-gate",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/human-gate"
+  },
+  {
+    "plugin": "agent-launcher-skills",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/agent-launcher"
+  },
+  {
+    "plugin": "agent-memory",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/agent-memory"
+  },
+  {
+    "plugin": "spinning-up-deep-rl",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/spinning-up-deep-rl"
+  },
+  {
+    "plugin": "deep-learning-book",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/deep-learning-book"
+  },
+  {
+    "plugin": "loop-library",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/loop-library"
+  },
+  {
+    "plugin": "agent-regression-evals",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/agent-regression-evals"
+  },
+  {
+    "plugin": "agent-run-forensics",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/agent-run-forensics"
+  },
+  {
+    "plugin": "readme-polish",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/readme-polish"
+  },
+  {
+    "plugin": "i18n-localization",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/i18n-localization"
+  },
+  {
+    "plugin": "commit-craft",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/commit-craft"
+  },
+  {
+    "plugin": "coding-agent-rollout",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/coding-agent-rollout"
+  },
+  {
+    "plugin": "month-end-close",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/finance/month-end-close"
+  },
+  {
+    "plugin": "mobile-release",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/mobile-release"
+  },
+  {
+    "plugin": "cloud-finops",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/engineering/cloud-finops"
+  },
+  {
+    "plugin": "support-ops",
+    "upstream": "alirezarezvani/claude-skills",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "path": "./vendor/alirezarezvani_claude-skills/business-growth/support-ops"
+  },
+  {
+    "plugin": "marketing-skills-coreyhaines31",
+    "upstream": "coreyhaines31/marketingskills",
+    "commit": "913b9028f33948979784d5fe012f604d42eb9b7c",
+    "path": "./vendor/coreyhaines31_marketingskills"
+  },
+  {
+    "plugin": "context7",
+    "upstream": "upstash/context7",
+    "commit": "c2b859dde4cb3b207dd6bfda261bddc07e279226",
+    "path": "./vendor/upstash_context7/plugins/claude/context7"
+  },
+  {
+    "plugin": "document-skills",
+    "upstream": "anthropics/skills",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "./vendor/anthropics_skills"
+  },
+  {
+    "plugin": "frontend-design",
+    "upstream": "anthropics/claude-plugins-official",
+    "commit": "03ee161f621d745fa84a4b88e935cebdbf446fd3",
+    "path": "./vendor/anthropics_claude-plugins-official/plugins/frontend-design"
+  },
+  {
+    "plugin": "skill-creator",
+    "upstream": "anthropics/claude-plugins-official",
+    "commit": "03ee161f621d745fa84a4b88e935cebdbf446fd3",
+    "path": "./vendor/anthropics_claude-plugins-official/plugins/skill-creator"
+  },
+  {
+    "plugin": "hyperframes",
+    "upstream": "heygen-com/hyperframes",
+    "commit": "ee101a5a58e621c75183987f2b019fdb92af1313",
+    "path": "./vendor/heygen-com_hyperframes/skills"
+  },
+  {
+    "plugin": "seo-toolkit",
+    "upstream": "AgriciDaniel/claude-seo",
+    "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+    "path": "./vendor/AgriciDaniel_claude-seo"
+  },
+  {
+    "plugin": "caveman-juliusbrussee",
+    "upstream": "JuliusBrussee/caveman",
+    "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+    "path": "./vendor/JuliusBrussee_caveman"
+  },
+  {
+    "plugin": "msi-extra-skills",
+    "upstream": "vercel-labs/skills + vercel-labs/agent-skills",
+    "commit": "2c1a66758d4f33edde852d687e72344dd3391ac2 / 18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "path": "./vendor/msi/msi-extra-skills"
+  },
+  {
+    "plugin": "msi-mcp-connectors",
+    "upstream": "vendor MCP endpoints",
+    "commit": "n/a",
+    "path": "./vendor/msi/msi-mcp-connectors"
+  }
+]

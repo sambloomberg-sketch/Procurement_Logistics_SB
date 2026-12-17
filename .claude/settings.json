@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "extraKnownMarketplaces": {
+    "gstack": { "source": { "source": "github", "repo": "garrytan/gstack" } },
+    "superpowers-dev": { "source": { "source": "github", "repo": "obra/superpowers" } },
+    "openai-codex": { "source": { "source": "github", "repo": "openai/codex-plugin-cc" } },
+    "claude-for-financial-services": { "source": { "source": "github", "repo": "anthropics/financial-services-plugins" } },
+    "claude-for-legal": { "source": { "source": "github", "repo": "anthropics/claude-for-legal" } },
+    "claude-code-skills": { "source": { "source": "github", "repo": "alirezarezvani/claude-skills" } },
+    "marketingskills": { "source": { "source": "github", "repo": "coreyhaines31/marketingskills" } },
+    "context7-marketplace": { "source": { "source": "github", "repo": "upstash/context7" } },
+    "anthropic-agent-skills": { "source": { "source": "github", "repo": "anthropics/skills" } },
+    "hyperframes": { "source": { "source": "github", "repo": "heygen-com/hyperframes" } },
+    "agricidaniel-claude-seo": { "source": { "source": "github", "repo": "AgriciDaniel/claude-seo" } },
+    "caveman": { "source": { "source": "github", "repo": "JuliusBrussee/caveman" } }
+  },
+  "enabledPlugins": {
+    "gstack@gstack": true,
+    "superpowers@superpowers-dev": true,
+    "codex@openai-codex": false,
+
+    "financial-analysis@claude-for-financial-services": true,
+    "investment-banking@claude-for-financial-services": true,
+    "equity-research@claude-for-financial-services": true,
+    "private-equity@claude-for-financial-services": true,
+    "fund-admin@claude-for-financial-services": true,
+    "operations@claude-for-financial-services": true,
+
+    "commercial-legal@claude-for-legal": true,
+    "privacy-legal@claude-for-legal": true,
+    "product-legal@claude-for-legal": true,
+    "corporate-legal@claude-for-legal": true,
+    "employment-legal@claude-for-legal": true,
+    "regulatory-legal@claude-for-legal": true,
+    "ai-governance-legal@claude-for-legal": true,
+    "litigation-legal@claude-for-legal": true,
+    "ip-legal@claude-for-legal": true,
+    "legal-builder-hub@claude-for-legal": true,
+
+    "finance-skills@claude-code-skills": true,
+    "product-skills@claude-code-skills": true,
+    "pm-skills@claude-code-skills": true,
+
+    "marketing-skills@marketingskills": true,
+    "context7@context7-marketplace": false,
+
+    "frontend-design@claude-plugins-official": true,
+    "skill-creator@claude-plugins-official": true,
+    "document-skills@anthropic-agent-skills": true,
+    "hyperframes@hyperframes": true,
+    "claude-seo@agricidaniel-claude-seo": true,
+    "caveman@caveman": true
+  }
+}
