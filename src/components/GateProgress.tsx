@@ -18,29 +18,30 @@ const GATE_COLORS: Record<number, { active: string; done: string; dot: string }>
 
 export function GateProgress({ gates, compact = false }: GateProgressProps) {
   if (compact) {
+    const summary = gates
+      .map((gate) => {
+        const label = TOLLGATE_STATUS_CONFIG[gate.status as keyof typeof TOLLGATE_STATUS_CONFIG]?.label ?? gate.status;
+        return `${GATE_DEFINITIONS[gate.id].name}, ${label}`;
+      })
+      .join('; ');
     return (
-      <div className="flex items-center gap-1">
-        {gates.map((gate) => {
-          const statusConf = TOLLGATE_STATUS_CONFIG[gate.status as keyof typeof TOLLGATE_STATUS_CONFIG];
-          const colors = GATE_COLORS[gate.id];
-          return (
-            <div
-              key={gate.id}
-              title={`${GATE_DEFINITIONS[gate.id].name}: ${statusConf?.label ?? gate.status}`}
-              className={cn(
-                'h-2 flex-1 rounded-full transition-all',
-                gate.status === 'approved'
-                  ? colors.done
-                  : gate.status === 'in_review'
-                    ? colors.active + ' animate-pulse'
-                    : gate.status === 'rejected'
-                      ? 'bg-red-400'
-                      : 'bg-slate-200',
-              )}
-            />
-          );
-        })}
-      </div>
+      <span role="img" aria-label={summary} title={summary} className="flex items-center gap-1">
+        {gates.map((gate) => (
+          <span
+            key={gate.id}
+            className={cn(
+              'h-1.5 flex-1 rounded-full',
+              gate.status === 'approved'
+                ? 'bg-label-2'
+                : gate.status === 'in_review'
+                  ? 'bg-accent-fill'
+                  : gate.status === 'rejected'
+                    ? 'bg-critical'
+                    : 'bg-fill',
+            )}
+          />
+        ))}
+      </span>
     );
   }
 
@@ -57,7 +58,7 @@ export function GateProgress({ gates, compact = false }: GateProgressProps) {
           return (
             <div key={gate.id} className="flex flex-col items-center flex-1">
               {idx > 0 && (
-                <div className="absolute" style={{ left: `${(idx / 4) * 100 - 10}%`, top: '16px', width: '20%', zIndex: 0 }}>
+                <div className="absolute" style={{ left: `${(idx / 5) * 100 - 10}%`, top: '16px', width: '20%', zIndex: 0 }}>
                   <div
                     className={cn(
                       'h-0.5 w-full',

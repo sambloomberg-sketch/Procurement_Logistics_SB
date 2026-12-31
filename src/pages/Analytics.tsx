@@ -51,7 +51,7 @@ export function Analytics({ projects }: AnalyticsProps) {
         <p className="text-slate-500 mt-1">Portfolio insights and tollgate performance</p>
       </div>
 
-      <div className="grid grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         {[
           { label: 'Total Projects', value: projects.length, icon: Activity, color: 'text-blue-600', bg: 'bg-blue-50' },
           { label: 'Active', value: projects.filter((p) => p.status === 'active').length, icon: TrendingUp, color: 'text-emerald-600', bg: 'bg-emerald-50' },
@@ -72,7 +72,7 @@ export function Analytics({ projects }: AnalyticsProps) {
         ))}
       </div>
 
-      <div className="grid grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
           <h3 className="font-semibold text-slate-900 mb-4 flex items-center gap-2">
             <BarChart3 className="w-4 h-4 text-blue-500" />

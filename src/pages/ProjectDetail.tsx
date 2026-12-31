@@ -113,7 +113,7 @@ export function ProjectDetail({
         </div>
       </div>
 
-      <div className="grid grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div className="col-span-1 space-y-4">
           <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-5 space-y-3">
             <h3 className="font-semibold text-slate-900 text-sm">Project Overview</h3>
@@ -179,7 +179,7 @@ export function ProjectDetail({
           )}
         </div>
 
-        <div className="col-span-2 space-y-4">
+        <div className="lg:col-span-2 space-y-4">
           <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-6">
             <h3 className="font-semibold text-slate-900 mb-5">Tollgate Progress</h3>
             <GateProgress currentGate={project.currentGate} gates={project.gates} />

@@ -134,7 +134,7 @@ export function IntakeForm({ onSubmit, onCancel }: IntakeFormProps) {
                   </div>
                 </div>
                 {idx < STEPS.length - 1 && (
-                  <div className={cn('flex-1 h-0.5 mx-3 -mt-5', isCompleted ? 'bg-emerald-300' : 'bg-slate-200')} />
+                  <div className={cn('flex-1 h-0.5 mx-0 sm:mx-3 -mt-5', isCompleted ? 'bg-emerald-300' : 'bg-slate-200')} />
                 )}
               </div>
             );
@@ -169,7 +169,7 @@ export function IntakeForm({ onSubmit, onCancel }: IntakeFormProps) {
                 {errors.description && <ErrorMsg>{errors.description.message}</ErrorMsg>}
               </div>
 
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-1.5">
                   <Label required>Project Type</Label>
                   <select {...register('projectType', { required: true })} className={inputClass(false)}>
@@ -181,7 +181,7 @@ export function IntakeForm({ onSubmit, onCancel }: IntakeFormProps) {
 
                 <div className="space-y-1.5">
                   <Label required>Priority</Label>
-                  <div className="grid grid-cols-4 gap-2">
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                     {(Object.entries(PRIORITY_CONFIG) as [ProjectPriority, typeof PRIORITY_CONFIG[ProjectPriority]][]).map(([val, conf]) => (
                       <label key={val} className="cursor-pointer">
                         <input type="radio" value={val} {...register('priority')} className="sr-only" />
@@ -216,7 +216,7 @@ export function IntakeForm({ onSubmit, onCancel }: IntakeFormProps) {
             <div className="space-y-5">
               <SectionTitle>Financial &amp; Timeline</SectionTitle>
 
-              <div className="grid grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="col-span-2 space-y-1.5">
                   <Label required>Estimated Budget</Label>
                   <input
@@ -239,7 +239,7 @@ export function IntakeForm({ onSubmit, onCancel }: IntakeFormProps) {
                 </div>
               </div>
 
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-1.5">
                   <Label required>Start Date</Label>
                   <input
@@ -275,7 +275,7 @@ export function IntakeForm({ onSubmit, onCancel }: IntakeFormProps) {
             <div className="space-y-5">
               <SectionTitle>Requester &amp; Stakeholders</SectionTitle>
 
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-1.5">
                   <Label required>Requested By</Label>
                   <input
