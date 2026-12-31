@@ -25,6 +25,15 @@ export function formatCurrency(amount: number, currency = 'USD'): string {
   }).format(amount);
 }
 
+export function formatCompactCurrency(amount: number, currency = 'USD'): string {
+  return new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency,
+    notation: 'compact',
+    maximumFractionDigits: 2,
+  }).format(amount);
+}
+
 export function generateId(): string {
   return `proj-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
 }

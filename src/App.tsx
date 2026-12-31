@@ -63,7 +63,7 @@ function App() {
   };
 
   return (
-    <div className="flex min-h-screen bg-slate-50">
+    <div className="min-h-screen bg-grouped">
       <Sidebar
         currentPage={currentPage}
         onNavigate={handleNavigate}
@@ -72,12 +72,13 @@ function App() {
       />
 
       {/* Main Content */}
-      <main className="flex-1 ml-64 min-h-screen">
-        <div className="max-w-7xl mx-auto px-6 py-8">
+      <main className="min-[900px]:ml-[15.625rem] min-h-screen">
+        <div className="max-w-6xl mx-auto px-4 min-[900px]:px-8 pt-8 pb-28 min-[900px]:pb-10">
           {currentPage === 'dashboard' && (
             <Dashboard
               projects={projects}
               onViewProject={handleViewProject}
+              onViewAll={() => handleNavigate('projects')}
               onNewRequest={() => setCurrentPage('intake')}
             />
           )}
